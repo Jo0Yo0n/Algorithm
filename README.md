@@ -17,6 +17,7 @@
 | [0733-flood-fill](https://github.com/Jo0Yo0n/Algorithm/tree/master/0733-flood-fill) |
 | [0792-binary-search](https://github.com/Jo0Yo0n/Algorithm/tree/master/0792-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/Jo0Yo0n/Algorithm/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1207-unique-number-of-occurrences](https://github.com/Jo0Yo0n/Algorithm/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Jo0Yo0n/Algorithm/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Jo0Yo0n/Algorithm/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Jo0Yo0n/Algorithm/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
@@ -28,6 +29,7 @@
 | [0001-two-sum](https://github.com/Jo0Yo0n/Algorithm/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Jo0Yo0n/Algorithm/tree/master/0141-linked-list-cycle) |
 | [0242-valid-anagram](https://github.com/Jo0Yo0n/Algorithm/tree/master/0242-valid-anagram) |
+| [1207-unique-number-of-occurrences](https://github.com/Jo0Yo0n/Algorithm/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Jo0Yo0n/Algorithm/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Jo0Yo0n/Algorithm/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 ## String
