@@ -10,8 +10,6 @@ class Solution {
 
         for (int i = 0; i < length; i++) {
             word1Map[word1.charAt(i) - 'a']++;
-        }
-        for (int i = 0; i < length; i++) {
             word2Map[word2.charAt(i) - 'a']++;
         }
 
