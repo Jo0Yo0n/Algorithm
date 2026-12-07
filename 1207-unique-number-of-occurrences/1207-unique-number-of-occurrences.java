@@ -7,11 +7,10 @@ class Solution {
             map.put(n, map.getOrDefault(n, 0) + 1);
         }
 
-        for (Map.Entry<Integer, Integer> e : map.entrySet()) {
-            if (set.contains(e.getValue())) {
+        for (int value : map.values()) {
+            if (!set.add(value)) {
                 return false;
             }
-            set.add(e.getValue());
         }
 
         return true;
