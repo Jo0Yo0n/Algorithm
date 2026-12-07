@@ -1,43 +1,28 @@
 class Solution {
     public boolean closeStrings(String word1, String word2) {
-        Map<Character, Integer> word1Map = new HashMap<>();
-        Map<Character, Integer> word2Map = new HashMap<>();
+        int[] word1Map = new int[26];
+        int[] word2Map = new int[26];
 
         if (word1.length() != word2.length()) {
             return false;
         }
+        int length = word1.length();
 
-        for (char c : word1.toCharArray()) {
-            word1Map.put(c, word1Map.getOrDefault(c, 0) + 1);
+        for (int i = 0; i < length; i++) {
+            word1Map[word1.charAt(i) - 'a']++;
         }
-        for (char c : word2.toCharArray()) {
-            word2Map.put(c, word2Map.getOrDefault(c, 0) + 1);
-        }
-
-        if (!word1Map.keySet().equals(word2Map.keySet())) {
-            return false;
+        for (int i = 0; i < length; i++) {
+            word2Map[word2.charAt(i) - 'a']++;
         }
 
-        List<Integer> word1Array = new ArrayList<>();
-        List<Integer> word2Array = new ArrayList<>();
-
-        for (int value : word1Map.values()) {
-            word1Array.add(value);
-        }
-        for (int value : word2Map.values()) {
-            word2Array.add(value);
-        }
-        Collections.sort(word1Array);
-        Collections.sort(word2Array);
-        if (!word1Array.equals(word2Array)) {
-            return false;
+        for (int i = 0; i < 26; i++) {
+            if ((word1Map[i] != 0) != (word2Map[i] != 0)) {
+                return false;
+            }
         }
 
-        return true;
+        Arrays.sort(word1Map);
+        Arrays.sort(word2Map);
+        return Arrays.equals(word1Map, word2Map);
     }
 }
-
-// c: 1, a: 2, b: 3
-// a: 1, b: 2, c: 3
-
-// keySet이 같고, 빈도 ArrayList가 같으면 true
