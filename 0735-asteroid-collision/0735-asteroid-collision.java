@@ -3,27 +3,19 @@ class Solution {
         Deque<Integer> stack = new ArrayDeque<>();
 
         for (int asteroid : asteroids) {
-            while (stack.size() > 0) {
+            while (!stack.isEmpty() && asteroid < 0 && stack.peekLast() > 0) {
                 int top = stack.peekLast();
 
-                if (asteroid > 0 || (asteroid < 0 && top < 0)) {
+                if (top > -asteroid) {
+                    asteroid = 0;
                     break;
                 }
-                else {
-                    int absTop = Math.abs(top);
-                    int absAsteroid = Math.abs(asteroid);
-
-                    if (absTop > absAsteroid) {
-                        asteroid = 0;
-                        break;
-                    } else if (absTop < absAsteroid) {
-                        stack.pollLast();
-                        
-                    } else {
-                        asteroid = 0;
-                        stack.pollLast();
-                        break;
-                    }
+                if (top < -asteroid) {
+                    stack.pollLast();
+                } else {
+                    asteroid = 0;
+                    stack.pollLast();
+                    break;
                 }
             }
 
@@ -32,8 +24,12 @@ class Solution {
             }
         }
 
-        return stack.stream()
-            .mapToInt(Integer::intValue)
-            .toArray();
+        int[] answer = new int[stack.size()];
+        int i = 0;
+        for (int s : stack) {
+            answer[i++] = s;
+        }
+
+        return answer;
     }
 }
