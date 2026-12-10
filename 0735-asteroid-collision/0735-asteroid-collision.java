@@ -6,17 +6,13 @@ class Solution {
             while (!stack.isEmpty() && asteroid < 0 && stack.peekLast() > 0) {
                 int top = stack.peekLast();
 
-                if (top > -asteroid) {
+                if (top <= -asteroid) {
+                    stack.pollLast();
+                }
+                if (top >= -asteroid) {
                     asteroid = 0;
                     break;
-                }
-                if (top < -asteroid) {
-                    stack.pollLast();
-                } else {
-                    asteroid = 0;
-                    stack.pollLast();
-                    break;
-                }
+                } 
             }
 
             if (asteroid != 0) {
