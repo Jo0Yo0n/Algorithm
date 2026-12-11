@@ -45,6 +45,7 @@
 | [0242-valid-anagram](https://github.com/Jo0Yo0n/Algorithm/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Jo0Yo0n/Algorithm/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/Jo0Yo0n/Algorithm/tree/main/0392-is-subsequence/) | Easy |
+| [0394-decode-string](https://github.com/Jo0Yo0n/Algorithm/tree/main/0394-decode-string/) | Medium |
 | [0443-string-compression](https://github.com/Jo0Yo0n/Algorithm/tree/main/0443-string-compression/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Jo0Yo0n/Algorithm/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Jo0Yo0n/Algorithm/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
@@ -56,6 +57,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Jo0Yo0n/Algorithm/tree/master/0020-valid-parentheses) |
 | [0232-implement-queue-using-stacks](https://github.com/Jo0Yo0n/Algorithm/tree/master/0232-implement-queue-using-stacks) |
+| [0394-decode-string](https://github.com/Jo0Yo0n/Algorithm/tree/main/0394-decode-string/) | Medium |
 | [0735-asteroid-collision](https://github.com/Jo0Yo0n/Algorithm/tree/main/0735-asteroid-collision/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Jo0Yo0n/Algorithm/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Linked List
@@ -67,6 +69,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Jo0Yo0n/Algorithm/tree/master/0021-merge-two-sorted-lists) |
+| [0394-decode-string](https://github.com/Jo0Yo0n/Algorithm/tree/main/0394-decode-string/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
