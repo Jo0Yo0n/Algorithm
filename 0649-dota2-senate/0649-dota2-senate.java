@@ -14,25 +14,23 @@ class Solution {
         }
 
         while(dire > 0 && radiant > 0) {
-            char cur = deque.peekFirst();
+            char cur = deque.pollFirst();
             
             if (cur == 'D') {
                 if (banD > 0) {
-                    deque.pollFirst();
                     banD -= 1;
                     dire -= 1;
                 } else {
                     banR += 1;
-                    deque.addLast(deque.pollFirst());
+                    deque.addLast(cur);
                 }
             } else {
                 if (banR > 0) {
-                    deque.pollFirst();
                     banR -= 1;
                     radiant -= 1;
                 } else {
                     banD += 1;
-                    deque.addLast(deque.pollFirst());
+                    deque.addLast(cur);
                 }
             }
         }
