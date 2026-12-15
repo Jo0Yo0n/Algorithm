@@ -138,10 +138,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Jo0Yo0n/Algorithm/tree/master/0232-implement-queue-using-stacks) |
+| [0933-number-of-recent-calls](https://github.com/Jo0Yo0n/Algorithm/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Jo0Yo0n/Algorithm/tree/master/0232-implement-queue-using-stacks) |
+| [0933-number-of-recent-calls](https://github.com/Jo0Yo0n/Algorithm/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -192,4 +194,8 @@
 | [0735-asteroid-collision](https://github.com/Jo0Yo0n/Algorithm/tree/main/0735-asteroid-collision/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/Jo0Yo0n/Algorithm/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Jo0Yo0n/Algorithm/tree/main/2390-removing-stars-from-a-string/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0933-number-of-recent-calls](https://github.com/Jo0Yo0n/Algorithm/tree/main/0933-number-of-recent-calls/) | Easy |
 <!---LeetCode Topics End-->
