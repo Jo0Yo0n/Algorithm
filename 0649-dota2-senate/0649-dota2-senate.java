@@ -1,40 +1,28 @@
 class Solution {
     public String predictPartyVictory(String senate) {
-        Deque<Character> deque = new ArrayDeque<>();
-        int dire = 0, radiant = 0;
-        int banD = 0, banR = 0;
+        Queue<Integer> rq = new ArrayDeque<>();
+        Queue<Integer> dq = new ArrayDeque<>();
 
-        for(int i = 0; i < senate.length(); i++) {
-            deque.addLast(senate.charAt(i));
-            if (senate.charAt(i) == 'D') {
-                dire += 1;
+        int n = senate.length();
+        for(int i = 0; i < n; i++) {
+            if (senate.charAt(i) == 'R') {
+                rq.offer(i);
             } else {
-                radiant += 1;
+                dq.offer(i);
             }
         }
 
-        while(dire > 0 && radiant > 0) {
-            char cur = deque.pollFirst();
-            
-            if (cur == 'D') {
-                if (banD > 0) {
-                    banD -= 1;
-                    dire -= 1;
-                } else {
-                    banR += 1;
-                    deque.addLast(cur);
-                }
+        while (!rq.isEmpty() && !dq.isEmpty()) {
+            int r = rq.poll();
+            int d = dq.poll();
+
+            if (r < d) {
+                rq.offer(r + n);
             } else {
-                if (banR > 0) {
-                    banR -= 1;
-                    radiant -= 1;
-                } else {
-                    banD += 1;
-                    deque.addLast(cur);
-                }
+                dq.offer(d + n);
             }
         }
 
-        return dire > 0 ? "Dire" : "Radiant";
+        return rq.isEmpty() ? "Dire" : "Radiant";
     }
 }
