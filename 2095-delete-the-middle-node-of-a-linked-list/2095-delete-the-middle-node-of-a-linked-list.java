@@ -10,27 +10,19 @@
  */
 class Solution {
     public ListNode deleteMiddle(ListNode head) {
-        ListNode pointer = head;
-        int n = 0;
-
         if (head == null || head.next == null) {
             return null;
         }
 
-        while (pointer != null) {
-            n++;
-            pointer = pointer.next;
+        ListNode slow = head;
+        ListNode fast = head.next.next;
+
+        while (fast != null && fast.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
         }
 
-        int middle = n / 2;
-        int i = 0;
-        pointer = head;
-        while (i < middle - 1) {
-            pointer = pointer.next;
-            i++;
-        }
-
-        pointer.next = pointer.next.next;
+        slow.next = slow.next.next;
 
         return head;
     }
