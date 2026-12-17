@@ -10,17 +10,13 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-        return solve(head);
-    }
-
-    ListNode solve(ListNode cur) {
-        if (cur == null || cur.next == null) {
-            return cur;
+        if (head == null || head.next == null) {
+            return head;
         }
-        
-        ListNode head = solve(cur.next);
-        cur.next.next = cur;
-        cur.next = null;
-        return head;
+
+        ListNode answer = reverseList(head.next);
+        head.next.next = head;
+        head.next = null;
+        return answer;
     }
 }
