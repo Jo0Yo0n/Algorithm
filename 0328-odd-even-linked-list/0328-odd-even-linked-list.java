@@ -10,13 +10,13 @@
  */
 class Solution {
     public ListNode oddEvenList(ListNode head) {
-        if (head == null || head.next == null) {
+        if (head == null) {
             return head;
         }
-        
+
         ListNode odd = head;
         ListNode even = head.next;
-        ListNode evenStart = head.next;
+        ListNode evenHead = head.next;
 
         while (even != null && even.next != null) {
             odd.next = even.next;
@@ -25,7 +25,7 @@ class Solution {
             even = even.next;
         }
 
-        odd.next = evenStart;
+        odd.next = evenHead;
         return head;
     }
 }
