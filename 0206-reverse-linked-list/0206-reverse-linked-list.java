@@ -9,23 +9,20 @@
  * }
  */
 class Solution {
+    ListNode answer;
+
     public ListNode reverseList(ListNode head) {
-        if (head == null) {
-            return head;
+        solve(null, head);
+
+        return answer;
+    }
+
+    void solve(ListNode prev, ListNode cur) {
+        if (cur == null) {
+            answer = prev;
+            return;
         }
-
-        ListNode cur = head;
-        ListNode prev = null;
-        ListNode next;
-
-        while(cur != null) {
-            next = cur.next;
-            cur.next = prev;
-            prev = cur;
-
-            cur = next;
-        }
-
-        return prev;
+        solve(cur, cur.next);
+        cur.next = prev;
     }
 }
