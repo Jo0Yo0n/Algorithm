@@ -66,6 +66,7 @@
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Jo0Yo0n/Algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Jo0Yo0n/Algorithm/tree/master/0141-linked-list-cycle) |
+| [0328-odd-even-linked-list](https://github.com/Jo0Yo0n/Algorithm/tree/main/0328-odd-even-linked-list/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Jo0Yo0n/Algorithm/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
