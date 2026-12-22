@@ -18,17 +18,24 @@ class Solution {
             pointer = pointer.next;
         }
 
-        int[] sum = new int[n / 2];
-        Arrays.fill(sum, 0);
+        int half = n / 2;
         int i = 0;
+        ListNode reverse = null;
         pointer = head;
         while (pointer != null) {
-            int t = i < n / 2 ? i : n - 1 - i;
-            sum[t] += pointer.val;
-            max = Math.max(max, sum[t]);
+            if (i < half) {
+                ListNode temp = pointer.next;
+                pointer.next = reverse;
+                reverse = pointer;
+                pointer = temp;
+                i++;
+                continue;
+            }
 
-            i++;
+            max = Math.max(pointer.val + reverse.val, max);
             pointer = pointer.next;
+            reverse = reverse.next;
+            i++;
         }
 
         return max;
