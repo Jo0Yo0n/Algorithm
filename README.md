@@ -60,6 +60,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/Jo0Yo0n/Algorithm/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/Jo0Yo0n/Algorithm/tree/main/0394-decode-string/) | Medium |
 | [0735-asteroid-collision](https://github.com/Jo0Yo0n/Algorithm/tree/main/0735-asteroid-collision/) | Medium |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Jo0Yo0n/Algorithm/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Jo0Yo0n/Algorithm/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -69,6 +70,7 @@
 | [0206-reverse-linked-list](https://github.com/Jo0Yo0n/Algorithm/tree/main/0206-reverse-linked-list/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/Jo0Yo0n/Algorithm/tree/main/0328-odd-even-linked-list/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Jo0Yo0n/Algorithm/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Jo0Yo0n/Algorithm/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -95,6 +97,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/Jo0Yo0n/Algorithm/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/Jo0Yo0n/Algorithm/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Jo0Yo0n/Algorithm/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Jo0Yo0n/Algorithm/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
