@@ -10,32 +10,30 @@
  */
 class Solution {
     public int pairSum(ListNode head) {
-        ListNode pointer = head;
+        ListNode cur = head;
         int n = 0, max = 0;
 
-        while (pointer != null) {
+        while (cur != null) {
             n++;
-            pointer = pointer.next;
+            cur = cur.next;
         }
 
         int half = n / 2;
-        int i = 0;
-        ListNode reverse = null;
-        pointer = head;
-        while (pointer != null) {
-            if (i < half) {
-                ListNode temp = pointer.next;
-                pointer.next = reverse;
-                reverse = pointer;
-                pointer = temp;
-                i++;
-                continue;
-            }
+        ListNode right = head;
+        ListNode left = null;
+        right = head;
 
-            max = Math.max(pointer.val + reverse.val, max);
-            pointer = pointer.next;
-            reverse = reverse.next;
-            i++;
+        for (int i = 0; i < half; i++) {
+            ListNode temp = right.next;
+            right.next = left;
+            left = right;
+            right = temp;
+        }
+
+        while (right != null) {
+            max = Math.max(right.val + left.val, max);
+            right = right.next;
+            left = left.next;
         }
 
         return max;
