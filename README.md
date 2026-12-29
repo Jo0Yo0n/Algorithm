@@ -105,6 +105,7 @@
 | [0110-balanced-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/Jo0Yo0n/Algorithm/tree/main/0872-leaf-similar-trees/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,6 +114,7 @@
 | [0226-invert-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0733-flood-fill](https://github.com/Jo0Yo0n/Algorithm/tree/master/0733-flood-fill) |
+| [0872-leaf-similar-trees](https://github.com/Jo0Yo0n/Algorithm/tree/main/0872-leaf-similar-trees/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -126,6 +128,7 @@
 | [0110-balanced-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/Jo0Yo0n/Algorithm/tree/main/0872-leaf-similar-trees/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
