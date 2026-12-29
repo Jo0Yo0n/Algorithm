@@ -40,8 +40,7 @@ class Solution {
             TreeNode cur = stack.pop();
 
             if (cur.left == null && cur.right == null) {
-                Integer q = queue.poll();
-                if (q == null || q != cur.val) {
+                if (queue.isEmpty() || queue.poll() != cur.val) {
                     return false;
                 }
                 continue;
