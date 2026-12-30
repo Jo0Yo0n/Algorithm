@@ -14,25 +14,21 @@
  * }
  */
 class Solution {
-    int count;
-
     public int goodNodes(TreeNode root) {
-        findGoodNodes(root.val, root);
-
-        return count;
+        return findGoodNodes(root.val, root);
     }
 
-    void findGoodNodes(int max, TreeNode node) {
+    int findGoodNodes(int max, TreeNode node) {
         if (node == null) {
-            return;
+            return 0;
         }
 
+        int good = 0;
         if (max <= node.val) {
-            count++;
+            good = 1;
             max = node.val;
         }
 
-        findGoodNodes(max, node.left);
-        findGoodNodes(max, node.right);
+        return good + findGoodNodes(max, node.left) + findGoodNodes(max, node.right);
     }
 }
