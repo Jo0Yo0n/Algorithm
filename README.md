@@ -106,6 +106,7 @@
 | [0226-invert-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/Jo0Yo0n/Algorithm/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -115,12 +116,14 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0733-flood-fill](https://github.com/Jo0Yo0n/Algorithm/tree/master/0733-flood-fill) |
 | [0872-leaf-similar-trees](https://github.com/Jo0Yo0n/Algorithm/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/Jo0Yo0n/Algorithm/tree/master/0733-flood-fill) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -129,6 +132,7 @@
 | [0226-invert-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Jo0Yo0n/Algorithm/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/Jo0Yo0n/Algorithm/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Jo0Yo0n/Algorithm/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
